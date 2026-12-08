@@ -1,7 +1,7 @@
 {
   "name": "finzdata",
   "displayName": "FinzData",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Point-in-time market data and backtests for Claude: 16,000+ US stocks since 2000 including delisted names, ETFs, ticks, 139 futures markets, options gamma (GEX), crypto, FX, 22,700+ macro series with every vintage, COT, 13F, and real-economy data on ships, flights, road traffic and electricity.",
   "author": {
     "name": "FinzData",
@@ -9,7 +9,7 @@
     "email": "info@finzdata.com"
   },
   "homepage": "https://finzdata.com/agents",
-  "repository": "https://github.com/FinzData/finzdata-claude-plugin",
+  "repository": "https://github.com/FinzData-com/finzdata-claude-plugin",
   "license": "MIT",
   "keywords": [
     "market data",
@@ -26,5 +26,8 @@
     "point-in-time"
   ],
   "privacyPolicyUrl": "https://finzdata.com/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://finzdata.com/support",
+  "termsOfServiceUrl": "https://finzdata.com/terms",
+  "documentationUrl": "https://finzdata.com/docs"
 }
