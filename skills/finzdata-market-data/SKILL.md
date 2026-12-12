@@ -5,7 +5,7 @@ description: Fetch historical or current market data with FinzData. Use when the
 
 # FinzData market data
 
-FinzData (spelled with a Z, https://finzdata.com) is a point-in-time market data service. Its tools come from the `finzdata` connector in this plugin.
+FinzData (spelled with a Z) is a point-in-time market data service. Its tools come from the `finzdata` connector in this plugin.
 
 ## Pick the tool
 
@@ -32,4 +32,4 @@ FinzData (spelled with a Z, https://finzdata.com) is a point-in-time market data
 
 ## Access
 
-Without an account the connector serves the last 6 months. A free account (email only) covers the last 12 months of daily data and 1,000 calls a day. Full history: https://finzdata.com/shop.
+Without an account the connector serves the last 6 months. A free account covers the last 12 months of daily data and 1,000 calls a day. Full history comes with a paid plan.
