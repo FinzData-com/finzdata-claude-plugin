@@ -41,6 +41,34 @@ Try asking:
 
 No sign-up is needed to try it: without an account the connector serves the last 6 months. A free FinzData account (email only) covers the last 12 months of daily data with 1,000 calls a day. Full history is available at https://finzdata.com/shop.
 
+### Prices (USD)
+
+| What | Price |
+|---|---|
+| Try it, no account | Free: last 6 months |
+| Free account (email only) | Free: last 12 months of daily data, 1,000 data calls and 5 backtests a day |
+| Data call beyond the free allowance | $0.001 per call |
+| Backtest beyond the free allowance | $0.05 per run (a repeat of the same spec is free) |
+| Export | $0.50 |
+| Daily updates | $19.95 a month |
+| Equity history bundle | $195 for the first 5 years, $95 for each further 5 years |
+| Equity data, one ticker | $19 for 5 years, $69 for 30 years |
+| Futures Complete, all 139 markets | $79 |
+| GEX Complete, whole market | $79 (one ticker from $29) |
+| Crypto Complete, all 497 pairs | $79 |
+| FX Complete, all 79 currency pairs | $79 |
+| Indexes Complete, all 123 indexes | $79 |
+| S&P 500 Special or Nasdaq-100 Special | $195 each |
+| Options end-of-day chains | $49 for one underlying, $495 for Magnificent 7 + SPY + QQQ, $2,950 for every underlying |
+| Tick data, 5 years | $49 for one ticker, $295 for Magnificent 7 + SPY + QQQ, $1,495 for the Top 100, $4,950 Complete |
+| Global Macro Pulse | $29 for one theme, $145 for four themes, $195 for one dataset |
+| Buyback Data | $149 |
+| Corporate Actions, Fundamentals & Valuation, Security Master | $299 each |
+| Research Master | $599 |
+| Institutional | $975 one-time, then $59.95 a month for updates |
+
+One-time prices unless a month is stated. Shop and checkout: https://finzdata.com/shop
+
 ## Data and privacy
 
 The plugin contains only instructions (Markdown skills) and a reference to the FinzData connector; it runs no code on your machine. When Claude calls a FinzData tool, the tool name and its arguments (for example tickers, dates and strategy specs) are sent to api.finzdata.com, which returns the data. If you sign in, requests are tied to your FinzData account for usage limits and billing. The plugin sends nothing to any other service. Privacy policy: https://finzdata.com/privacy. Terms: https://finzdata.com/terms.
